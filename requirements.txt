@@ -1,0 +1,7 @@
+# YOLOv8 Vehicle Speed Detector — Dépendances
+# pip install -r requirements.txt
+
+ultralytics>=8.0.0       # YOLOv8 (inclut PyTorch automatiquement)
+opencv-python>=4.8.0     # Traitement vidéo et affichage
+numpy>=1.24.0            # Calculs numériques
+flask>=3.0.0             # Dashboard web temps réel
