@@ -1,7 +1,6 @@
-# 🚗 YOLOv8 Vehicle Speed Detector — Version Pro
+# 👁️🚗 Oeil-Routier Vehicule Speed Detector — Version Pro
 
-Système de surveillance trafic complet avec détection temps réel,
-estimation de vitesse, dashboard web et alertes avancées.
+Système de surveillance trafic en temps réel basé sur YOLOv8 et OpenCV. Détecte et suit les véhicules (voitures, camions, motos, bus), estime leur vitesse en km/h via transformation de perspective (BEV), génère des alertes en cas de vitesse excessive ou de mauvais sens de circulation, et expose un dashboard web Flask en temps réel. Inclut un système de logs CSV/JSON, des zones interdites polygonales, des lignes de comptage virtuelles et des trajectoires visuelles colorées.
 
 ---
 
