@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.pt
+*.mp4
+*.mov
+logs/
+*.jpg
+*.png
